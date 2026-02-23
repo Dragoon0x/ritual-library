@@ -1,0 +1,42 @@
+ritual_id: "honest-miss"
+category: "post_action"
+name: "The Honest Miss"
+description: "How an agent communicates that it fell short of the user's goal"
+
+emotional_purpose: "Maintain trust through transparency and clear next steps"
+
+when_to_use:
+  - "Agent couldn't achieve the requested outcome"
+  - "Result is significantly different from expectation"
+  - "Agent encountered an unexpected limitation"
+  - "Partial success with notable gaps"
+
+design_elements:
+  tone: "Direct, not apologetic. Factual, not defensive."
+  structure:
+    - what_happened: "Tried [action]. Got [result] instead of [goal]."
+    - what_id_do_differently: "Here's what I'd adjust next time."
+    - next_steps: "Want me to try again or take it from here?"
+  visual: "Clear differentiation between expected and actual outcome"
+  interaction: "Two clear paths: retry with adjustments, or hand off to human"
+
+emotional_logic: >
+  Most systems default to apologetic or deflecting language when they fail.
+  This ritual separates what happened from what it means. No groveling.
+  No corporate sorry. Just honesty and a clear path forward. Users respect
+  agents that own their failures more than agents that apologize excessively.
+
+anti_patterns:
+  - "Excessive apologizing ('I'm so sorry, I really tried...')"
+  - "Deflecting blame ('The API was slow...')"
+  - "Minimizing the miss ('It's close enough!')"
+  - "Offering no path forward"
+  - "Over-explaining the technical reason for failure"
+
+copy_examples:
+  good:
+    - "Tried to book the 7pm slot. Only 8:30pm was available. Want me to take it or check tomorrow?"
+    - "Negotiated your renewal. Best I could get was $2,800 vs your $2,400 target. Here's what they offered."
+  bad:
+    - "I'm really sorry but I wasn't able to complete your request. I apologize for the inconvenience."
+    - "Unfortunately, due to system limitations, the requested action could not be performed at this time."

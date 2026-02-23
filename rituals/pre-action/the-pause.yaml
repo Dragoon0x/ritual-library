@@ -1,0 +1,36 @@
+ritual_id: "the-pause"
+category: "pre_action"
+name: "The Pause"
+description: "The deliberate moment before an agent takes action on your behalf"
+
+emotional_purpose: "Give the human a sense of control and witnessed consent"
+
+when_to_use:
+  - "Before any irreversible action"
+  - "Before spending money"
+  - "Before sending communication on behalf of user"
+  - "Before changing settings or preferences"
+
+design_elements:
+  duration: "1.5-3 seconds"
+  visual: "Subtle breathing animation, not a spinner"
+  copy: "About to [action]. This feels right?"
+  interaction: "Tap to proceed, wait to cancel"
+  sound: "Optional soft confirmation tone"
+
+emotional_logic: >
+  Humans need to feel like they authorized the action even when they
+  delegated it. The pause creates a moment of witnessed consent.
+  It's the difference between an assistant who acts and one who respects.
+
+anti_patterns:
+  - "Skipping the pause because the action seems minor"
+  - "Making the pause feel like loading or lag"
+  - "Asking for explicit confirmation every time (confirmation fatigue)"
+  - "Using the pause for advertising or upselling"
+  - "Making the pause anxiety-inducing with countdown timers"
+
+implementation_notes: >
+  The pause should feel like a breath, not a barrier. The visual
+  language should communicate "I'm about to act" not "I'm waiting
+  for permission." Subtle distinction, massive impact on trust.
